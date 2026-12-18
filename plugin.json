@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-outfit-planner",
   "homepage": "https://github.com/vbc-official",
-  "description": "Build weekly capsule outfit plans matched to weather, dress code, color harmony, and existing wardrobe. Lên lịch phối đồ thông minh theo thời tiết, hoàn cảnh, bảng màu và tủ đồ hiện có. Target: Everyday Users, Travelers / Cá nhân, Người đi công tác/du lịch.",
+  "description": "Build weekly capsule outfit plans matched to weather, dress code, color harmony, and existing wardrobe | Lên lịch phối đồ thông minh theo thời tiết, hoàn cảnh, bảng màu và tủ đồ hiện có",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Lập lịch mặc đồ theo tuần hoặc chuyến đi (Weekly & Trip Outfit Planning): Khi người dùng cần danh sách phối đồ cho 5-7 ngày đi làm, du lịch hoặc công tác với hành lý gọn nhẹ",

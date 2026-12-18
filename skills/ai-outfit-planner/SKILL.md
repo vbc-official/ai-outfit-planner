@@ -1,7 +1,7 @@
 ---
 name: ai-outfit-planner
 description: >-
-  Use when applying AI Outfit Planner: Build weekly capsule outfit plans matched to weather, dress code, color harmony, and existing wardrobe. | Lên lịch phối đồ thông minh theo thời tiết, hoàn cảnh, bảng màu và tủ đồ hiện có.
+  Use when you need to build weekly capsule outfit plans matched to weather, dress code, color harmony, and existing wardrobe | Kích hoạt khi cần lên lịch phối đồ thông minh theo thời tiết, hoàn cảnh, bảng màu và tủ đồ hiện có.
 ---
 
 # AI Outfit Planner

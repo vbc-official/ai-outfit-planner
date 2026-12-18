@@ -56,6 +56,14 @@ Copy `skills/ai-outfit-planner/` into `~/.gemini/config/skills/`, `~/.claude/ski
 - *"Tối ưu tủ đồ hiện có (Existing Wardrobe Optimization): Khi người dùng muốn tận dụng các món đồ sẵn có để tạo ra nhiều bộ trang phục mới mà không cần mua sắm thêm"*
 - *"Phối đồ theo thời tiết & độ ẩm (Weather-Adaptive Layering): Khi cần ứng phó với thời tiết thay đổi, đặc biệt là khí hậu nhiệt đới nóng ẩm tại Việt Nam hoặc vùng ôn đới bốn mùa"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Build weekly capsule outfit plans matched to weather, dress code, color harmony, and existing wardrobe
+- **Target Audience:** Everyday Users, Travelers
+- **Operating Manual:** See [skills/ai-outfit-planner/SKILL.md](./skills/ai-outfit-planner/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-outfit-planner to build weekly capsule outfit plans matched to weather, dress code, color harmony, and existing wardrobe."*
+
 ---
 
 ## License / Giấy phép
